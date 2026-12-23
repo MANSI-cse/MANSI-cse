@@ -39,7 +39,7 @@ flowchart LR
 Front-end prototype for reporting rural and urban civic issues, with voice input and location detection.
 `HTML` `CSS` `JavaScript`
 
-### [Secure Vaultt](https://github.com/MANSI-cse/Secure-Vaultt)
+### [Secure_Vaultt](https://github.com/MANSI-cse/Secure_Vaultt)
 Security-focused application exploring encryption, authentication and real-time chat (code upload in progress).
 `Node.js` `Express` `Socket.io`
 
