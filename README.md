@@ -1,6 +1,8 @@
 <div align="center">
 
-# Mansi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=190&section=header&text=Hi%2C%20I%27m%20Mansi&fontSize=52&fontColor=ffffff" width="100%" alt="Hi, I'm Mansi"/>
+
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=36BCF7&center=true&vCenter=true&width=550&lines=Web+Developer;Problem+Solver;Exploring+Cloud+and+AI)](https://git.io/typing-svg)
 
 **B.Tech CS/IT (2027) | Aspiring Software & AI Engineer**
 
@@ -8,19 +10,30 @@
 
 </div>
 
-## About
+## 👩‍💻 About
 
 Computer science student building web applications, with an interest in problem solving, cloud and AI. Currently learning Next.js, AWS and Docker, and open to software engineering and AI internships.
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, C++, JavaScript |
-| Web | React, Node.js |
-| Cloud & DevOps | AWS, Docker |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,nodejs,express,aws,docker,git,github" alt="Python, C++, JavaScript, HTML, CSS, React, Node.js, Express, AWS, Docker, Git, GitHub"/>
+</div>
 
-## Projects
+## 🎯 What I'm Focusing On
+
+| 💻 Development | ☁️ Cloud | 🧠 Problem Solving |
+|---|---|---|
+| Next.js and full-stack apps | AWS and Docker | Data structures and algorithms on LeetCode |
+
+## 🗺️ Learning Roadmap
+
+```mermaid
+flowchart LR
+    A[JavaScript & React] --> B[Next.js] --> C[Docker] --> D[AWS] --> E[AI applications]
+```
+
+## 🚀 Projects
 
 ### [Citizen Complaint & Public Service Portal](https://github.com/MANSI-cse/Citizen-Complaint-and-public-service-Portal)
 Front-end prototype for reporting rural and urban civic issues, with voice input and location detection.
@@ -30,13 +43,13 @@ Front-end prototype for reporting rural and urban civic issues, with voice input
 Security-focused application exploring encryption, authentication and real-time chat (code upload in progress).
 `Node.js` `Express` `Socket.io`
 
-## Achievements & Certifications
+## 🏆 Achievements & Certifications
 
 - Top 10, Hackathon X 2025
 - AWS Certified Cloud Practitioner
 - Author of 10+ Medium articles on DevOps and algorithms
 
-## Coding Activity
+## 📊 Coding Activity
 
 <div align="center">
   <a href="https://leetcode.com/u/yw64rRJX7d/">
@@ -44,4 +57,6 @@ Security-focused application exploring encryption, authentication and real-time 
   </a>
   <img src="https://streak-stats.demolab.com/?user=MANSI-cse&hide_border=true" width="420" alt="GitHub streak"/>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
