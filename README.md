@@ -60,3 +60,4 @@ Security-focused application exploring encryption, authentication and real-time 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
+
