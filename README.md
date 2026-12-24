@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:152238,50:315C74,100:52B788&height=190&section=header&text=Mansi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20AI%20Engineer%20in%20the%20making&descAlignY=60&descSize=17" width="100%" alt="Mansi — Software and AI Engineer in the making"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:152238,50:315C74,100:52B788&height=210&section=header&text=Mansi&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%26%20AI%20Engineer%20in%20the%20making&descAlignY=60&descSize=18" width="100%" alt="Mansi"/>
 
-### 👋 Hi, I'm Mansi!
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=52B788&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mansi+%F0%9F%91%8B;I+build+full-stack+projects;Exploring+AI+and+security;Open+to+internship+opportunities" alt="Typing introduction"/>
 
 **B.Tech CS/IT · Class of 2027**
 
@@ -11,28 +11,35 @@ Currently open to **software engineering and AI internship opportunities**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-1f2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANSI-cse?tab=repositories)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yw64rRJX7d/)
+![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=for-the-badge)
+![Internships](https://img.shields.io/badge/Internships-Open-52B788?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🧑‍🍳 Projects I’m proud of
-
-### 🍜 ZaikaZone
-**Food recommendations, served with a little machine learning.**
-
-A recommendation demo built with synthetic data, with an Android app in progress.
-
-`Python` `scikit-learn` `Kotlin` · [Explore ZaikaZone](https://github.com/MANSI-cse/Zaikazone)
+## 🚀 Featured Projects
 
 ### 🔐 Secure_Vaultt
-**A security-focused web app with encrypted messaging tools.**
+> A security-focused web app with encrypted messaging tools.
 
-- AES-256-CBC encryption and email OTP/JWT authentication
-- SHA-256 hash-chained activity logs
-- Real-time chat, steganography, and a Python service for audio and DNA modes
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-`React` `Node.js` `Express` `Socket.io` `Python` `Flask` · [Explore Secure_Vaultt](https://github.com/MANSI-cse/Secure_Vaultt) · [Documentation](https://github.com/MANSI-cse/Secure_Vaultt/tree/main/docs)
+| Feature | Details |
+|---|---|
+| 🔒 Encryption | AES-256-CBC |
+| 📧 Authentication | Email OTP and JWT |
+| 🔗 Activity logs | SHA-256 hash chain |
+| 💬 Messaging | Real-time chat and steganography |
+| 🧬 Extra modes | Python service for audio and DNA |
+
+<details>
+<summary><b>🏗️ View architecture</b></summary>
 
 ```mermaid
 flowchart LR
@@ -41,40 +48,53 @@ flowchart LR
     P[Flask service: audio and DNA modes]
 ```
 
-### 🏛️ Citizen Complaint Portal
-A front-end prototype for reporting civic issues, with voice input and location detection.
+</details>
 
-`HTML` `CSS` `JavaScript` · [Explore the project](https://github.com/MANSI-cse/Citizen-Complaint-and-public-service-Portal)
+**[💻 Explore the code](https://github.com/MANSI-cse/Secure_Vaultt)** · **[📖 Documentation](https://github.com/MANSI-cse/Secure_Vaultt/tree/main/docs)**
 
 ---
 
-## 🧰 My toolkit
+### 🍜 ZaikaZone
+> Food recommendations, served with a little machine learning.
 
-| Area | Technologies |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Status](https://img.shields.io/badge/Android%20app-In%20progress-orange?style=flat-square)
+
+| Feature | Details |
 |---|---|
-| Languages | Python · C++ · JavaScript |
-| Web | React · Node.js · Express · HTML · CSS |
-| Tools | Git · GitHub · Docker · AWS |
-| Exploring | Next.js · Applied AI |
+| 🤖 Recommendations | Based on order history and popularity |
+| 📊 Analytics | Pre-orders by hour |
+| 💬 Review sentiment | Word-list demo |
+| 🛒 Android app | Menu and cart, in progress |
 
-## ✨ A few highlights
+*ML results come from synthetic data.*
+
+**[💻 Explore ZaikaZone](https://github.com/MANSI-cse/Zaikazone)**
+
+---
+
+## 🧰 My Toolkit
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,react,nextjs,nodejs,express,html,css,git,github,docker,aws&perline=7" alt="Python, C++, JavaScript, React, Next.js, Node.js, Express, HTML, CSS, Git, GitHub, Docker, AWS"/>
+<br/><sub>Currently exploring: Next.js · Applied AI</sub>
+</div>
+
+## ✨ Highlights
 
 - 🏆 Top 10, Hackathon X 2025
 - ☁️ AWS Certified Cloud Practitioner
 - ✍️ Author of 10+ Medium articles on DevOps and algorithms
 
-## 📈 Problem solving
+## 📈 Problem Solving
 
 <div align="center">
-  <a href="https://leetcode.com/u/yw64rRJX7d/">
-    <img src="https://leetcard.jacoblin.cool/yw64rRJX7d?ext=contest" width="420" alt="LeetCode contest and problem-solving statistics"/>
-  </a>
-  <br/>
-  <sub>Always learning, one problem at a time. 🧠</sub>
-</div>
+<a href="https://leetcode.com/u/yw64rRJX7d/"><img src="https://leetcard.jacoblin.cool/yw64rRJX7d?theme=nord&ext=contest" width="420" alt="LeetCode statistics"/></a>
+<br/><sub>Always learning, one problem at a time. 🧠</sub>
 
-<div align="center">
+*Thanks for stopping by. Feel free to explore my projects!* 🚀
 
-*Thanks for stopping by — feel free to explore my projects!* 🚀
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:52B788,50:315C74,100:152238&height=110&section=footer" width="100%" alt=""/>
 </div>
