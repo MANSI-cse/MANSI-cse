@@ -1,25 +1,38 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=140&text=Mansi&fontSize=48&fontColor=ffffff" width="100%" alt="Mansi"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:152238,50:315C74,100:52B788&height=190&section=header&text=Mansi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20AI%20Engineer%20in%20the%20making&descAlignY=60&descSize=17" width="100%" alt="Mansi — Software and AI Engineer in the making"/>
 
-### Aspiring Software & AI Engineer · B.Tech CS/IT, 2027
+### 👋 Hi, I'm Mansi!
 
-Building secure full-stack applications · Open to SWE and AI internships
+**B.Tech CS/IT · Class of 2027**
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/yw64rRJX7d/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github)](https://github.com/MANSI-cse?tab=repositories)
+I build full-stack projects and explore practical applications of AI and security.
+Currently open to **software engineering and AI internship opportunities**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-1f2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANSI-cse?tab=repositories)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yw64rRJX7d/)
 
 </div>
 
-## 🔐 Featured Project: [Secure_Vaultt](https://github.com/MANSI-cse/Secure_Vaultt)
+---
 
-A security-focused web application with encrypted messaging tools.
+## 🧑‍🍳 Projects I’m proud of
 
-- **Encryption:** AES-256-CBC
-- **Authentication:** email OTP and JWT
-- **Integrity:** SHA-256 hash-chained activity logs
-- **Also includes:** real-time chat, steganography, and a Python service for audio and DNA modes
+### 🍜 ZaikaZone
+**Food recommendations, served with a little machine learning.**
+
+A recommendation demo built with synthetic data, with an Android app in progress.
+
+`Python` `scikit-learn` `Kotlin` · [Explore ZaikaZone](https://github.com/MANSI-cse/Zaikazone)
+
+### 🔐 Secure_Vaultt
+**A security-focused web app with encrypted messaging tools.**
+
+- AES-256-CBC encryption and email OTP/JWT authentication
+- SHA-256 hash-chained activity logs
+- Real-time chat, steganography, and a Python service for audio and DNA modes
+
+`React` `Node.js` `Express` `Socket.io` `Python` `Flask` · [Explore Secure_Vaultt](https://github.com/MANSI-cse/Secure_Vaultt) · [Documentation](https://github.com/MANSI-cse/Secure_Vaultt/tree/main/docs)
 
 ```mermaid
 flowchart LR
@@ -28,32 +41,40 @@ flowchart LR
     P[Flask service: audio and DNA modes]
 ```
 
-`React` `Node.js` `Express` `Socket.io` `Python` `Flask` · [Docs](https://github.com/MANSI-cse/Secure_Vaultt/tree/main/docs)
+### 🏛️ Citizen Complaint Portal
+A front-end prototype for reporting civic issues, with voice input and location detection.
 
-## 🚀 More Projects
+`HTML` `CSS` `JavaScript` · [Explore the project](https://github.com/MANSI-cse/Citizen-Complaint-and-public-service-Portal)
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Citizen Complaint Portal](https://github.com/MANSI-cse/Citizen-Complaint-and-public-service-Portal) | Front-end prototype for reporting civic issues, with voice input and location detection | HTML, CSS, JavaScript |
-| [ZaikaZone](https://github.com/MANSI-cse/Zaikazone) | Food recommendation demo on synthetic data; Android app in progress | Python, scikit-learn, Kotlin |
+---
 
-## 🛠️ Skills
+## 🧰 My toolkit
 
-**Languages:** Python, C++, JavaScript  
-**Web:** React, Node.js, Express, HTML, CSS  
-**Tools:** Git, GitHub, Docker, AWS  
-**Learning:** Next.js and applied AI
+| Area | Technologies |
+|---|---|
+| Languages | Python · C++ · JavaScript |
+| Web | React · Node.js · Express · HTML · CSS |
+| Tools | Git · GitHub · Docker · AWS |
+| Exploring | Next.js · Applied AI |
 
-## 🏆 Achievements
+## ✨ A few highlights
 
-- Top 10, Hackathon X 2025
-- AWS Certified Cloud Practitioner
-- Author of 10+ Medium articles on DevOps and algorithms
+- 🏆 Top 10, Hackathon X 2025
+- ☁️ AWS Certified Cloud Practitioner
+- ✍️ Author of 10+ Medium articles on DevOps and algorithms
 
-## 📊 Problem Solving
+## 📈 Problem solving
 
 <div align="center">
   <a href="https://leetcode.com/u/yw64rRJX7d/">
-    <img src="https://leetcard.jacoblin.cool/yw64rRJX7d?ext=contest" width="420" alt="LeetCode statistics"/>
+    <img src="https://leetcard.jacoblin.cool/yw64rRJX7d?ext=contest" width="420" alt="LeetCode contest and problem-solving statistics"/>
   </a>
+  <br/>
+  <sub>Always learning, one problem at a time. 🧠</sub>
+</div>
+
+<div align="center">
+
+*Thanks for stopping by — feel free to explore my projects!* 🚀
+
 </div>
